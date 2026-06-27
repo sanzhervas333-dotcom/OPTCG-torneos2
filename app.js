@@ -172,7 +172,7 @@ async function syncLeadersOnline(){
   try{
     let page=1, all=[], totalPages=1;
     do{
-      const res = await fetch(`https://apitcg.com/api/one-piece/cards?type=LEADER&limit=100&page=${page}`,{
+      const res = await fetch(`https://www.apitcg.com/api/one-piece/cards?type=LEADER&limit=100&page=${page}`,{
         headers:{ "x-api-key": state.apiKey }
       });
       if(!res.ok) throw new Error("HTTP "+res.status);
